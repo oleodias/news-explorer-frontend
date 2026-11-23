@@ -4,7 +4,11 @@ Aplicação para buscar notícias de qualquer tema na [News API](https://newsapi
 e salvar as favoritas numa conta pessoal. É o front-end do Projeto Final do
 curso de Desenvolvimento Web da TripleTen Brasil.
 
-🌐 **No ar:** https://leonews.kaiak.top · API: https://api.leonews.kaiak.top
+🌐 **Implantação:** o site ficou no ar em `https://leonews.kaiak.top` (API em
+`https://api.leonews.kaiak.top`), numa VM do Google Cloud com Nginx e HTTPS,
+durante a revisão das Etapas 2 e 3 (18 a 23/11/2026). Depois da aprovação, o
+servidor e os domínios foram desligados para não gerar custos; o código
+continua completo aqui e no [back-end](https://github.com/oleodias/news-explorer-backend).
 
 ## 📅 Sprints
 
@@ -13,7 +17,7 @@ Projeto da Sprint 19 (Projeto Final), feito em etapas.
 | Sprint       | O que foi feito neste repositório                                                                                                                          |
 | ------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | 19 — Etapa 1 | Marcação e estilos em React a partir do Figma, busca na News API, validação dos formulários, salvar e remover cartões (ainda sem back-end; login simulado) |
-| 19 — Etapa 3 | Conexão com a API própria: cadastro, login com JWT, sessão que volta ao reabrir a aba, rota protegida e artigos salvos no banco; front-end no ar           |
+| 19 — Etapa 3 | Conexão com a API própria: cadastro, login com JWT, sessão que volta ao reabrir a aba, rota protegida e artigos salvos no banco; front-end implantado      |
 
 O back-end (Etapa 2) fica no repositório
 [news-explorer-backend](https://github.com/oleodias/news-explorer-backend).
@@ -67,7 +71,8 @@ Abra o endereço que aparecer no terminal (normalmente http://localhost:5173).
 Para cadastro, login e artigos salvos, rode também o
 [back-end](https://github.com/oleodias/news-explorer-backend) em
 `localhost:3000`: no modo de desenvolvimento, o app chama a API local; no
-build, a API publicada.
+build, a API que estava publicada (hoje desligada: para testar o build,
+rode o back-end e troque o endereço em `src/utils/constants.js`).
 
 > A chave gratuita da News API só funciona a partir de `localhost`. Por isso,
 > no modo de desenvolvimento o app chama `newsapi.org` direto, e no build de
